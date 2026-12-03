@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2213A0
+test_cases:
+- expected_values:
+    RS6_COOLANT_T_MODELED_VALUE: 37
+  response: 7E8056213A00C1D
+- expected_values:
+    RS6_COOLANT_T_MODELED_VALUE: 59.2
+  response: 7E8056213A00CFB
+- expected_values:
+    RS6_COOLANT_T_MODELED_VALUE: 60.3
+  response: 7E8056213A00D06

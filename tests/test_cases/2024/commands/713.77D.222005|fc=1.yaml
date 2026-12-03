@@ -1,0 +1,14 @@
+command_id: 713.77D.222005|fc=1
+test_cases:
+- expected_values:
+    RS6_P_BRAKE_SERVO_UNIT: -765.25
+  response: 77D05622005D02C
+- expected_values:
+    RS6_P_BRAKE_SERVO_UNIT: -752.0625
+  response: 77D05622005D0FF
+- expected_values:
+    RS6_P_BRAKE_SERVO_UNIT: -751.5
+  response: 77D05622005D108
+- expected_values:
+    RS6_P_BRAKE_SERVO_UNIT: -570.375
+  response: 77D05622005DC5A

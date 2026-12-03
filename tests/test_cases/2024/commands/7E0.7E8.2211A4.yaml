@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211A4
+test_cases:
+- expected_values:
+    RS6_FUEL_PMP_CMD_DUTY: 10.00058
+  response: 7E8056211A4199A
+- expected_values:
+    RS6_FUEL_PMP_CMD_DUTY: 21.87341
+  response: 7E8056211A437FF
+- expected_values:
+    RS6_FUEL_PMP_CMD_DUTY: 25.39207
+  response: 7E8056211A44101
+- expected_values:
+    RS6_FUEL_PMP_CMD_DUTY: 31.60086
+  response: 7E8056211A450E6

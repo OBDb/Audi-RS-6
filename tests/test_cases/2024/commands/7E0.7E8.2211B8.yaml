@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211B8
+test_cases:
+- expected_values:
+    RS6_AIR_LEAKAGE: 5.6
+  response: 7E8056211B80038
+- expected_values:
+    RS6_AIR_LEAKAGE: 5.7
+  response: 7E8056211B80039
+- expected_values:
+    RS6_AIR_LEAKAGE: 5.8
+  response: 7E8056211B8003A
+- expected_values:
+    RS6_AIR_LEAKAGE: 5.9
+  response: 7E8056211B8003B
+- expected_values:
+    RS6_AIR_LEAKAGE: 6
+  response: 7E8056211B8003C

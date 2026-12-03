@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221018
+test_cases:
+- expected_values:
+    RS6_CLT_FAN_REQ_AC: 0
+  response: '7E8056210180000'
+- expected_values:
+    RS6_CLT_FAN_REQ_AC: 31.20109
+  response: 7E80562101809FC
+- expected_values:
+    RS6_CLT_FAN_REQ_AC: 54.79722
+  response: '7E8056210181189'

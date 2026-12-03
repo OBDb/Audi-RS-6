@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    RS6_PQ35_CAMS_END: 3
+  response: 7E805621341000F
+- expected_values:
+    RS6_PQ35_CAMS_END: -154
+  response: 7E805621341FCFE
+- expected_values:
+    RS6_PQ35_CAMS_END: -51
+  response: 7E805621341FF01

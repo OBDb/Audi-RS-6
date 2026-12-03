@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211D7
+test_cases:
+- expected_values:
+    RS6_HIGH_FUEL_P_CMD: 5.25
+  response: 7E8056211D72904
+- expected_values:
+    RS6_HIGH_FUEL_P_CMD: 8.064
+  response: 7E8056211D73F00
+- expected_values:
+    RS6_HIGH_FUEL_P_CMD: 9.086
+  response: 7E8056211D746FC
+- expected_values:
+    RS6_HIGH_FUEL_P_CMD: 24.618
+  response: 7E8056211D7C054

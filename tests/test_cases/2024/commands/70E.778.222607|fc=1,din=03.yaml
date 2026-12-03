@@ -1,0 +1,11 @@
+command_id: 70E.778.222607|fc=1,din=03
+test_cases:
+- expected_values:
+    RS6_CLT_FAN_ACTIVATION_SPEC: 0
+  response: '778056226070000'
+- expected_values:
+    RS6_CLT_FAN_ACTIVATION_SPEC: 50
+  response: 7780562260701F4
+- expected_values:
+    RS6_CLT_FAN_ACTIVATION_SPEC: 58.6
+  response: 77805622607024A

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22128A
+test_cases:
+- expected_values:
+    RS6_FUEL_T: 39
+  response: 7E80462128A74
+- expected_values:
+    RS6_FUEL_T: 99.75
+  response: 7E80462128AC5

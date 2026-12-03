@@ -1,0 +1,8 @@
+command_id: 7E5.7ED.225175|din=03
+test_cases:
+- expected_values:
+    RS6_BMS_V_DCHG_DYN_MIN: 40.6
+  response: 7ED056251750196
+- expected_values:
+    RS6_BMS_V_DCHG_DYN_MIN: 42.6
+  response: 7ED0562517501AA

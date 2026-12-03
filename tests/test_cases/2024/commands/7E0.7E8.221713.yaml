@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221713
+test_cases:
+- expected_values:
+    RS6_TOT_MASS_GASOLINE: 12.22381
+  response: 7E805621713023D
+- expected_values:
+    RS6_TOT_MASS_GASOLINE: 16.34108
+  response: 7E80562171302FE
+- expected_values:
+    RS6_TOT_MASS_GASOLINE: 16.38374
+  response: '7E8056217130300'

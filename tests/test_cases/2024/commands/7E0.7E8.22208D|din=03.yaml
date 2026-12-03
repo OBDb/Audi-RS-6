@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22208D|din=03
+test_cases:
+- expected_values:
+    RS6_DPF_DIST_SINCE_REGEN: 29009.1
+  response: 7E80762208D01BAA4CC
+- expected_values:
+    RS6_DPF_DIST_SINCE_REGEN: 29092.897
+  response: 7E80762208D01BBEC21
+- expected_values:
+    RS6_DPF_DIST_SINCE_REGEN: 29153.006
+  response: 7E80762208D01BCD6EE
+- expected_values:
+    RS6_DPF_DIST_SINCE_REGEN: 29154.314
+  response: 7E80762208D01BCDC0A
+- expected_values:
+    RS6_DPF_DIST_SINCE_REGEN: 29165.016
+  response: 7E80762208D01BD05D8
+- expected_values:
+    RS6_DPF_DIST_SINCE_REGEN: 29234.339
+  response: 7E80762208D01BE14A3

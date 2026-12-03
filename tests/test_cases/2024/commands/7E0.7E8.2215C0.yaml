@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2215C0
+test_cases:
+- expected_values:
+    RS6_IAT_RAW: 18.5
+  response: 7E8056215C00B64
+- expected_values:
+    RS6_IAT_RAW: 34.1
+  response: 7E8056215C00C00
+- expected_values:
+    RS6_IAT_RAW: 59.4
+  response: 7E8056215C00CFD
+- expected_values:
+    RS6_IAT_RAW: 65.4
+  response: 7E8056215C00D39

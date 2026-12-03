@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221135
+test_cases:
+- expected_values:
+    RS6_COOLANT_T: 80.2
+  response: 7E8056211350DCD
+- expected_values:
+    RS6_COOLANT_T: 80.6
+  response: 7E8056211350DD1
+- expected_values:
+    RS6_COOLANT_T: 82.1
+  response: 7E8056211350DE0
+- expected_values:
+    RS6_COOLANT_T: 86.9
+  response: 7E8056211350E10
+- expected_values:
+    RS6_COOLANT_T: 93.1
+  response: 7E8056211350E4E
+- expected_values:
+    RS6_COOLANT_T: 94.3
+  response: 7E8056211350E5A
+- expected_values:
+    RS6_COOLANT_T: 104.9
+  response: 7E8056211350EC4
+- expected_values:
+    RS6_COOLANT_T: 105
+  response: 7E8056211350EC5

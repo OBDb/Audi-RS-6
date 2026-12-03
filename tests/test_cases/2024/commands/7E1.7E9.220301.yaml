@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.220301
+test_cases:
+- expected_values:
+    RS6_CTRL_MODULE_T: 35
+  response: 7E9046203014B
+- expected_values:
+    RS6_CTRL_MODULE_T: 93
+  response: '7E90462030185'

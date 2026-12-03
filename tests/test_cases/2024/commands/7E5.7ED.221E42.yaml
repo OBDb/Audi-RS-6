@@ -1,0 +1,11 @@
+command_id: 7E5.7ED.221E42
+test_cases:
+- expected_values:
+    RS6_HVBAT_CELL_3_V: 3.587
+  response: 7ED05621E420E03
+- expected_values:
+    RS6_HVBAT_CELL_3_V: 3.789
+  response: 7ED05621E420ECD
+- expected_values:
+    RS6_HVBAT_CELL_3_V: 3.884
+  response: 7ED05621E420F2C

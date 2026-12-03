@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221059
+test_cases:
+- expected_values:
+    RS6_ACCEL_PEDAL_TQ_LIM: 0
+  response: '7E8056210590000'
+- expected_values:
+    RS6_ACCEL_PEDAL_TQ_LIM: 178.7
+  response: 7E80562105906FB
+- expected_values:
+    RS6_ACCEL_PEDAL_TQ_LIM: 594.3
+  response: '7E8056210591737'

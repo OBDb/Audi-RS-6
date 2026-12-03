@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221136
+test_cases:
+- expected_values:
+    RS6_HEIGHT_CORR: 0.79687
+  response: '7E8056211363300'
+- expected_values:
+    RS6_HEIGHT_CORR: 0.82781
+  response: 7E80562113634FB
+- expected_values:
+    RS6_HEIGHT_CORR: 0.82836
+  response: '7E8056211363504'

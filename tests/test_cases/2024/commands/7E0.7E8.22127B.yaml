@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22127B
+test_cases:
+- expected_values:
+    RS6_VARIABLE_VLV_TIM_INT_1: 0
+  response: 7E80562127B0000
+- expected_values:
+    RS6_VARIABLE_VLV_TIM_INT_1: 42.18136
+  response: 7E80562127B35FE
+- expected_values:
+    RS6_VARIABLE_VLV_TIM_INT_1: 50.98872
+  response: 7E80562127B4144

@@ -1,0 +1,22 @@
+command_id: 7E5.7ED.221E34|din=03
+test_cases:
+- expected_values:
+    RS6_BMS_CELL_V_MIN: 3.602
+    RS6_BMS_CELL_V_MIN_IDX: 0
+    RS6_HVBAT_CELL_V_MIN_NO: 5
+  response: 7ED07621E340E120005
+- expected_values:
+    RS6_BMS_CELL_V_MIN: 3.603
+    RS6_BMS_CELL_V_MIN_IDX: 0
+    RS6_HVBAT_CELL_V_MIN_NO: 1
+  response: 7ED07621E340E130001
+- expected_values:
+    RS6_BMS_CELL_V_MIN: 3.753
+    RS6_BMS_CELL_V_MIN_IDX: 0
+    RS6_HVBAT_CELL_V_MIN_NO: 1
+  response: 7ED07621E340EA90001
+- expected_values:
+    RS6_BMS_CELL_V_MIN: 3.873
+    RS6_BMS_CELL_V_MIN_IDX: 0
+    RS6_HVBAT_CELL_V_MIN_NO: 5
+  response: 7ED07621E340F210005

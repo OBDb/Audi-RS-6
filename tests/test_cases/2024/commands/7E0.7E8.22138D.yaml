@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22138D
+test_cases:
+- expected_values:
+    RS6_IGA_IGC_3: -35.25025
+  response: 7E80462138D01
+- expected_values:
+    RS6_IGA_IGC_3: 24.335
+  response: 7E80462138DA0

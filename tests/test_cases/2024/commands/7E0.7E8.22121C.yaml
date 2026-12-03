@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22121C
+test_cases:
+- expected_values:
+    RS6_AIR_FILLING: 14.93001
+  response: 7E80562121C027D
+- expected_values:
+    RS6_AIR_FILLING: 17.78944
+  response: 7E80562121C02F7
+- expected_values:
+    RS6_AIR_FILLING: 48.18853
+  response: 7E80562121C0808
+- expected_values:
+    RS6_AIR_FILLING: 100
+  response: 7E80562121C16E9

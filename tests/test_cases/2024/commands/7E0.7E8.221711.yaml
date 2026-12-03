@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221711
+test_cases:
+- expected_values:
+    RS6_RAT_EVAPORATED_FUEL_ACT: 0
+  response: '7E80462171100'
+- expected_values:
+    RS6_RAT_EVAPORATED_FUEL_ACT: 0.00781
+  response: '7E80462171101'
+- expected_values:
+    RS6_RAT_EVAPORATED_FUEL_ACT: 0.01562
+  response: '7E80462171102'
+- expected_values:
+    RS6_RAT_EVAPORATED_FUEL_ACT: 0.02343
+  response: '7E80462171103'

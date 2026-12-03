@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.222998
+test_cases:
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2787
+  response: 7E8056229980AE3
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2788
+  response: 7E8056229980AE4
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2791
+  response: 7E8056229980AE7
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2794
+  response: 7E8056229980AEA
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2795
+  response: 7E8056229980AEB
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2797
+  response: 7E8056229980AED
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2798
+  response: 7E8056229980AEE
+- expected_values:
+    RS6_MANUAL_ENG_STARTS: 2799
+  response: 7E8056229980AEF

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22121B|din=03
+test_cases:
+- expected_values:
+    RS6_POST_INJ_2_7E0_7E0: 3.3968
+  response: 7E80562121B212C
+- expected_values:
+    RS6_POST_INJ_2_7E0_7E0: 3.4788
+  response: 7E80562121B21F9
+- expected_values:
+    RS6_POST_INJ_2_7E0_7E0: 4.0968
+  response: 7E80562121B2802

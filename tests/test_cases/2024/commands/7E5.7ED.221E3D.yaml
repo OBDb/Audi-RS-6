@@ -1,0 +1,14 @@
+command_id: 7E5.7ED.221E3D
+test_cases:
+- expected_values:
+    RS6_HVBAT_CURRENT: -200
+  response: 7ED06621E3D0226AA
+- expected_values:
+    RS6_HVBAT_CURRENT: -200
+  response: 7ED06621E3D0243E2
+- expected_values:
+    RS6_HVBAT_CURRENT: -200
+  response: 7ED06621E3D02521A
+- expected_values:
+    RS6_HVBAT_CURRENT: -200
+  response: 7ED06621E3D027B96

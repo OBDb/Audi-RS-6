@@ -1,0 +1,26 @@
+command_id: 7E5.7ED.222A0B
+test_cases:
+- expected_values:
+    RS6_HVBAT_T: 21
+  response: 7ED04622A0B79
+- expected_values:
+    RS6_HVBAT_T: 23
+  response: 7ED04622A0B7B
+- expected_values:
+    RS6_HVBAT_T: 24
+  response: 7ED04622A0B7C
+- expected_values:
+    RS6_HVBAT_T: 26
+  response: 7ED04622A0B7E
+- expected_values:
+    RS6_HVBAT_T: 27
+  response: 7ED04622A0B7F
+- expected_values:
+    RS6_HVBAT_T: 28
+  response: 7ED04622A0B80
+- expected_values:
+    RS6_HVBAT_T: 29
+  response: 7ED04622A0B81
+- expected_values:
+    RS6_HVBAT_T: 30
+  response: 7ED04622A0B82

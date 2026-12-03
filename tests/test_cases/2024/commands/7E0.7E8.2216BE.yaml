@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2216BE
+test_cases:
+- expected_values:
+    RS6_VLV_LIFT_SYSTEM: 168
+  response: 7E8046216BEA8

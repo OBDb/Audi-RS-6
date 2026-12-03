@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22082D
+test_cases:
+- expected_values:
+    RS6_EXH_GAS_T_BEFORE_GPF: 161.1
+  response: 7E80562082D10F6
+- expected_values:
+    RS6_EXH_GAS_T_BEFORE_GPF: 675.2
+  response: 7E80562082D250B
+- expected_values:
+    RS6_EXH_GAS_T_BEFORE_GPF: 698.9
+  response: 7E80562082D25F8
+- expected_values:
+    RS6_EXH_GAS_T_BEFORE_GPF: 856
+  response: 7E80562082D2C1B

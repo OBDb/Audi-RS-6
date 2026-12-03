@@ -1,0 +1,8 @@
+command_id: 70E.778.222605|fc=1,din=03
+test_cases:
+- expected_values:
+    RS6_REFRIGERANT_P: 4
+  response: '7780462260514'
+- expected_values:
+    RS6_REFRIGERANT_P: 12.8
+  response: '7780462260540'

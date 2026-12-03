@@ -1,0 +1,14 @@
+command_id: 710.77A.222A09
+test_cases:
+- expected_values:
+    RS6_BAT_I: 1.478
+  response: 77A07622A09000005C6
+- expected_values:
+    RS6_BAT_I: 2.043
+  response: 77A07622A09000007FB
+- expected_values:
+    RS6_BAT_I: 2.048
+  response: 77A07622A0900000800
+- expected_values:
+    RS6_BAT_I: 23.845
+  response: 77A07622A0900005D25

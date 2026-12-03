@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221519
+test_cases:
+- expected_values:
+    RS6_FUEL_CONS_ACT_DRIVE: 0.09
+  response: '7E8056215190009'
+- expected_values:
+    RS6_FUEL_CONS_ACT_DRIVE: 2.51
+  response: 7E80562151900FB
+- expected_values:
+    RS6_FUEL_CONS_ACT_DRIVE: 2.56
+  response: '7E8056215190100'

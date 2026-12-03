@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2213F6
+test_cases:
+- expected_values:
+    RS6_NL_PRE_0: 2.48787
+  response: 7E8056213F67F61
+- expected_values:
+    RS6_NL_PRE_0: 2.49993
+  response: 7E8056213F67FFF
+- expected_values:
+    RS6_NL_PRE_0: 2.50374
+  response: 7E8056213F68031

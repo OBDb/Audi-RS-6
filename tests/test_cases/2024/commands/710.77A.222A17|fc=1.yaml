@@ -1,0 +1,8 @@
+command_id: 710.77A.222A17|fc=1
+test_cases:
+- expected_values:
+    RS6_OVERALL_ENERGY: 5336.1
+  response: 77A06622A170013DA
+- expected_values:
+    RS6_OVERALL_ENERGY: 5353.95
+  response: 77A06622A170013EB

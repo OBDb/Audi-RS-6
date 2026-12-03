@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221164
+test_cases:
+- expected_values:
+    RS6_HVBAT_SOC_DISP: 42.07
+  response: 7E805621164106F
+- expected_values:
+    RS6_HVBAT_SOC_DISP: 43.57
+  response: '7E8056211641105'
+- expected_values:
+    RS6_HVBAT_SOC_DISP: 46.07
+  response: 7E80562116411FF
+- expected_values:
+    RS6_HVBAT_SOC_DISP: 71.28
+  response: 7E8056211641BD8

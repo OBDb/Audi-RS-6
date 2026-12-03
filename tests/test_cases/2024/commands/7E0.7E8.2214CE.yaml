@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2214CE
+test_cases:
+- expected_values:
+    RS6_PQ35_POST_INJ_3_ACTIVATION_DURATION: 4.0372
+  response: 7E8056214CE276D
+- expected_values:
+    RS6_PQ35_POST_INJ_3_ACTIVATION_DURATION: 4.2
+  response: 7E8056214CE2904
+- expected_values:
+    RS6_PQ35_POST_INJ_3_ACTIVATION_DURATION: 4.3
+  response: 7E8056214CE29FE
+- expected_values:
+    RS6_PQ35_POST_INJ_3_ACTIVATION_DURATION: 4.5124
+  response: 7E8056214CE2C11

@@ -1,0 +1,44 @@
+command_id: 710.77A.22123A|fc=1
+test_cases:
+- expected_values:
+    RS6_BZE_Q_ELAD: 4713
+    RS6_BZE_Q_LAD: 4987.9
+  response: |-
+    77A100B62123A0000C2
+    77A21D70000B81AAAAA
+- expected_values:
+    RS6_BZE_Q_ELAD: 4713.5
+    RS6_BZE_Q_LAD: 4988.3
+  response: |-
+    77A100B62123A0000C2
+    77A21DB0000B81FAAAA
+- expected_values:
+    RS6_BZE_Q_ELAD: 4713.5
+    RS6_BZE_Q_LAD: 4988.7
+  response: |-
+    77A100B62123A0000C2
+    77A21DF0000B81FAAAA
+- expected_values:
+    RS6_BZE_Q_ELAD: 4720.5
+    RS6_BZE_Q_LAD: 4995
+  response: |-
+    77A100B62123A0000C3
+    77A211E0000B865AAAA
+- expected_values:
+    RS6_BZE_Q_ELAD: 4724.8
+    RS6_BZE_Q_LAD: 5000.6
+  response: |-
+    77A100B62123A0000C3
+    77A21560000B890AAAA
+- expected_values:
+    RS6_BZE_Q_ELAD: 4728.8
+    RS6_BZE_Q_LAD: 5004.8
+  response: |-
+    77A100B62123A0000C3
+    77A21800000B8B8AAAA
+- expected_values:
+    RS6_BZE_Q_ELAD: 4731.2
+    RS6_BZE_Q_LAD: 5006.6
+  response: |-
+    77A100B62123A0000C3
+    77A21920000B8D0AAAA

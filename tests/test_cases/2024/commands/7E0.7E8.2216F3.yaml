@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2216F3
+test_cases:
+- expected_values:
+    RS6_CRANKSHAFT_VSS: 0
+  response: 7E8056216F30000
+- expected_values:
+    RS6_CRANKSHAFT_VSS: 3967
+  response: 7E8056216F31EFE
+- expected_values:
+    RS6_CRANKSHAFT_VSS: 4783
+  response: 7E8056216F3255E

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221160
+test_cases:
+- expected_values:
+    RS6_ODO_HD: 66612722
+  response: 7E80762116003F86DF2
+- expected_values:
+    RS6_ODO_HD: 66623740
+  response: 7E80762116003F898FC
+- expected_values:
+    RS6_ODO_HD: 66781085
+  response: 7E80762116003FAFF9D
+- expected_values:
+    RS6_ODO_HD: 66846957
+  response: 7E80762116003FC00ED
+- expected_values:
+    RS6_ODO_HD: 66851584
+  response: 7E80762116003FC1300

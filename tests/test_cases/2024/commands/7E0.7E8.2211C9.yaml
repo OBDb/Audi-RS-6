@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211C9
+test_cases:
+- expected_values:
+    RS6_FUEL_PMP_ADPT: -56
+  response: 7E8056211C9FDD0
+- expected_values:
+    RS6_FUEL_PMP_ADPT: -51.3
+  response: 7E8056211C9FDFF
+- expected_values:
+    RS6_FUEL_PMP_ADPT: -51.1
+  response: 7E8056211C9FE01

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22109B
+test_cases:
+- expected_values:
+    RS6_ECT_RAD_OUT_2: -273
+  response: 7E80562109B0000
+- expected_values:
+    RS6_ECT_RAD_OUT_2: -273
+  response: 7E80562109B0001
+- expected_values:
+    RS6_ECT_RAD_OUT_2: -272.9
+  response: 7E80562109B0002

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22149E|fc=1,c=17
+test_cases:
+- expected_values:
+    RS6_INTAKE_AIR_T_IN_INTAKE_MANIFOLD: 3.75
+  response: 7E80462149E45
+- expected_values:
+    RS6_INTAKE_AIR_T_IN_INTAKE_MANIFOLD: 38.25
+  response: 7E80462149E73

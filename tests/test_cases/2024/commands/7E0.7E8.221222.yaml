@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221222
+test_cases:
+- expected_values:
+    RS6_TQ_LOSS_ADPT_AC_COMP: -14.8
+  response: 7E805621222FF6C
+- expected_values:
+    RS6_TQ_LOSS_ADPT_AC_COMP: -5.2
+  response: 7E805621222FFCC

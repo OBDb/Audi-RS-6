@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2239A4
+test_cases:
+- expected_values:
+    RS6_CHG_P_ACTUATOR_SPEC_7E0: 100
+  response: 7E8056239A42F5A
+- expected_values:
+    RS6_CHG_P_ACTUATOR_SPEC_7E0: 100
+  response: 7E8056239A471FF
+- expected_values:
+    RS6_CHG_P_ACTUATOR_SPEC_7E0: 100
+  response: 7E8056239A48B00
+- expected_values:
+    RS6_CHG_P_ACTUATOR_SPEC_7E0: 100
+  response: 7E8056239A4F8C9

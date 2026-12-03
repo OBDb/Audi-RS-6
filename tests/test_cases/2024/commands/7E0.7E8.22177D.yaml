@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22177D
+test_cases:
+- expected_values:
+    RS6_OIL_P_ACT_7E0: 80.8
+  response: 7E80562177D0328
+- expected_values:
+    RS6_OIL_P_ACT_7E0: 307.6
+  response: 7E80562177D0C04
+- expected_values:
+    RS6_OIL_P_ACT_7E0: 357.5
+  response: 7E80562177D0DF7
+- expected_values:
+    RS6_OIL_P_ACT_7E0: 489.8
+  response: 7E80562177D1322

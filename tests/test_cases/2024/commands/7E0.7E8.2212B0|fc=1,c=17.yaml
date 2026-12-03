@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2212B0|fc=1,c=17
+test_cases:
+- expected_values:
+    RS6_ACCELERATION_29BIT: 0
+  response: 7E8056212B00000
+- expected_values:
+    RS6_ACCELERATION_29BIT: -2.31
+  response: 7E8056212B0F6FA
+- expected_values:
+    RS6_ACCELERATION_29BIT: -0.181
+  response: 7E8056212B0FF4B

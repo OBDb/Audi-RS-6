@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221152
+test_cases:
+- expected_values:
+    RS6_MISFIRES__CYL__2: 1661
+  response: 7E805621152067D
+- expected_values:
+    RS6_MISFIRES__CYL__2: 1676
+  response: 7E805621152068C

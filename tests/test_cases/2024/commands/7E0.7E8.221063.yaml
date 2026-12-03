@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221063
+test_cases:
+- expected_values:
+    RS6_ENG_OUTLET_ECT_CALC: 44.1
+  response: 7E8056210630C64
+- expected_values:
+    RS6_ENG_OUTLET_ECT_CALC: 84.9
+  response: 7E8056210630DFC
+- expected_values:
+    RS6_ENG_OUTLET_ECT_CALC: 85.4
+  response: 7E8056210630E01

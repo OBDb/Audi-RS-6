@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211AC
+test_cases:
+- expected_values:
+    RS6_MAF_THROUGH_THROTTLE: 0
+  response: 7E8056211AC0000
+- expected_values:
+    RS6_MAF_THROUGH_THROTTLE: 76.5
+  response: 7E8056211AC02FD
+- expected_values:
+    RS6_MAF_THROUGH_THROTTLE: 539.3
+  response: 7E8056211AC1511

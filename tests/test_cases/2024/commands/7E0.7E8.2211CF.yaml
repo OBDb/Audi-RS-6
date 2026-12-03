@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211CF
+test_cases:
+- expected_values:
+    RS6_BRAKE_BOOSTER_P: 72.96782
+  response: 7E8056211CF074C
+- expected_values:
+    RS6_BRAKE_BOOSTER_P: 78.98336
+  response: 7E8056211CF07E6
+- expected_values:
+    RS6_BRAKE_BOOSTER_P: 79.99898
+  response: 7E8056211CF0800
+- expected_values:
+    RS6_BRAKE_BOOSTER_P: 172.96654
+  response: 7E8056211CF114C

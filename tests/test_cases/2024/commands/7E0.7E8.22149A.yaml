@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22149A
+test_cases:
+- expected_values:
+    RS6_MOTOR_RPM_ECM: 0
+  response: 7E80562149A0000
+- expected_values:
+    RS6_MOTOR_RPM_ECM: 1535.25
+  response: 7E80562149A17FD
+- expected_values:
+    RS6_MOTOR_RPM_ECM: 2442
+  response: 7E80562149A2628

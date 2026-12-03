@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2214F9
+test_cases:
+- expected_values:
+    RS6_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.64063
+  response: 7E8056214F95200
+- expected_values:
+    RS6_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.64845
+  response: 7E8056214F95300
+- expected_values:
+    RS6_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.65626
+  response: 7E8056214F95400
+- expected_values:
+    RS6_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.66407
+  response: 7E8056214F95500
+- expected_values:
+    RS6_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.67189
+  response: 7E8056214F95600
+- expected_values:
+    RS6_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR: 0.6797
+  response: 7E8056214F95700

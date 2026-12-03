@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221421
+test_cases:
+- expected_values:
+    RS6_EXH_T_BEFORE_CAT: 345.7
+  response: 7E805621421182C
+- expected_values:
+    RS6_EXH_T_BEFORE_CAT: 700.2
+  response: '7E8056214212605'
+- expected_values:
+    RS6_EXH_T_BEFORE_CAT: 776.3
+  response: 7E80562142128FE
+- expected_values:
+    RS6_EXH_T_BEFORE_CAT: 855.9
+  response: 7E8056214212C1A

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F433
+test_cases:
+- expected_values:
+    RS6_BARO: 80
+  response: 7E80462F43350
+- expected_values:
+    RS6_BARO: 81
+  response: 7E80462F43351
+- expected_values:
+    RS6_BARO: 82
+  response: 7E80462F43352
+- expected_values:
+    RS6_BARO: 83
+  response: 7E80462F43353
+- expected_values:
+    RS6_BARO: 84
+  response: 7E80462F43354

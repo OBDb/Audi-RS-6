@@ -1,0 +1,52 @@
+command_id: 713.77D.222B21|fc=1
+test_cases:
+- expected_values:
+    RS6_BRAKE_P: 0.00012
+  response: |-
+    77D1009622B210ADA0A
+    77D21CC0AD200000000
+- expected_values:
+    RS6_BRAKE_P: 0.00012
+  response: |-
+    77D1009622B210ADA0A
+    77D21D20AD400000000
+- expected_values:
+    RS6_BRAKE_P: 0.03072
+  response: |-
+    77D1009622B210ADC0D
+    77D213A0D9000000000
+- expected_values:
+    RS6_BRAKE_P: 8.09377
+  response: |-
+    77D1009622B210CEB0C
+    77D21D40CE000000000
+- expected_values:
+    RS6_BRAKE_P: 12.42364
+  response: |-
+    77D1009622B210E060D
+    77D21EC0DF800000000
+- expected_values:
+    RS6_BRAKE_P: 14.71863
+  response: |-
+    77D1009622B210E9C0E
+    77D21950EA800000000
+- expected_values:
+    RS6_BRAKE_P: 21.02218
+  response: |-
+    77D1009622B21103810
+    77D2132109200000000
+- expected_values:
+    RS6_BRAKE_P: 22.39918
+  response: |-
+    77D1009622B21109210
+    77D218E10BD00000000
+- expected_values:
+    RS6_BRAKE_P: 28.06014
+  response: |-
+    77D1009622B21120412
+    77D2106126200000000
+- expected_values:
+    RS6_BRAKE_P: 33.767
+  response: |-
+    77D1009622B21137913
+    77D215F138400000000

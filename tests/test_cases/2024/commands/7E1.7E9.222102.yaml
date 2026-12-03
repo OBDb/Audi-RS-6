@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.222102
+test_cases:
+- expected_values:
+    RS6_MQB_TCM_TRANSMISSION_INPUT_SPD: 0
+  response: '7E9056221020000'
+- expected_values:
+    RS6_MQB_TCM_TRANSMISSION_INPUT_SPD: 2236
+  response: 7E90562210222F0
+- expected_values:
+    RS6_MQB_TCM_TRANSMISSION_INPUT_SPD: 4231
+  response: 7E905622102421C

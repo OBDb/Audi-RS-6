@@ -1,0 +1,20 @@
+references:
+  - "https://en.wikipedia.org/wiki/Audi_RS_6"
+
+generations:
+  - name: "First Generation (C5)"
+    start_year: 2002
+    end_year: 2004
+    description: "Sedan and Avant with a 4.2 L twin-turbo V8."
+  - name: "Second Generation (C6)"
+    start_year: 2008
+    end_year: 2010
+    description: "Sedan and Avant with a 5.0 L twin-turbo V10."
+  - name: "Third Generation (C7)"
+    start_year: 2013
+    end_year: 2018
+    description: "Avant with a 4.0 L twin-turbo V8 and an eight-speed automatic."
+  - name: "Fourth Generation (C8)"
+    start_year: 2019
+    end_year: null
+    description: "Avant with a 4.0 L twin-turbo V8 mild hybrid, shared with the RS 7 and S8, and an eight-speed automatic."

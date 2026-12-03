@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.2251A7
+test_cases:
+- expected_values:
+    RS6_AUX_HYDRAULIC_PMP_V: 14.1
+  response: 7E9046251A78D
+- expected_values:
+    RS6_AUX_HYDRAULIC_PMP_V: 14.2
+  response: 7E9046251A78E
+- expected_values:
+    RS6_AUX_HYDRAULIC_PMP_V: 14.3
+  response: 7E9046251A78F
+- expected_values:
+    RS6_AUX_HYDRAULIC_PMP_V: 14.4
+  response: 7E9046251A790
+- expected_values:
+    RS6_AUX_HYDRAULIC_PMP_V: 15.2
+  response: 7E9046251A798

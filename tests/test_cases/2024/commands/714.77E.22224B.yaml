@@ -1,0 +1,17 @@
+command_id: 714.77E.22224B
+test_cases:
+- expected_values:
+    RS6_DASH_OIL_THERMAL_WEAR: 113
+  response: 77E0562224B0071
+- expected_values:
+    RS6_DASH_OIL_THERMAL_WEAR: 114
+  response: 77E0562224B0072
+- expected_values:
+    RS6_DASH_OIL_THERMAL_WEAR: 115
+  response: 77E0562224B0073
+- expected_values:
+    RS6_DASH_OIL_THERMAL_WEAR: 116
+  response: 77E0562224B0074
+- expected_values:
+    RS6_DASH_OIL_THERMAL_WEAR: 117
+  response: 77E0562224B0075

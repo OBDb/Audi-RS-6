@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211C8
+test_cases:
+- expected_values:
+    RS6_LOW_FUEL_P_ACT: 558.7
+  response: 7E8056211C815D3
+- expected_values:
+    RS6_LOW_FUEL_P_ACT: 588.9
+  response: 7E8056211C81701
+- expected_values:
+    RS6_LOW_FUEL_P_ACT: 614
+  response: 7E8056211C817FC
+- expected_values:
+    RS6_LOW_FUEL_P_ACT: 692.9
+  response: 7E8056211C81B11

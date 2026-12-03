@@ -1,0 +1,29 @@
+command_id: 710.77A.225505|fc=1
+test_cases:
+- expected_values:
+    RS6_STEER_WHL_T: 69
+  response: 77A056255054500
+- expected_values:
+    RS6_STEER_WHL_T: 72
+  response: 77A056255054800
+- expected_values:
+    RS6_STEER_WHL_T: 73
+  response: 77A056255054900
+- expected_values:
+    RS6_STEER_WHL_T: 75
+  response: 77A056255054B00
+- expected_values:
+    RS6_STEER_WHL_T: 76
+  response: 77A056255054C00
+- expected_values:
+    RS6_STEER_WHL_T: 81
+  response: 77A056255055100
+- expected_values:
+    RS6_STEER_WHL_T: 82
+  response: 77A056255055200
+- expected_values:
+    RS6_STEER_WHL_T: 84
+  response: 77A056255055400
+- expected_values:
+    RS6_STEER_WHL_T: 91
+  response: 77A056255055B00

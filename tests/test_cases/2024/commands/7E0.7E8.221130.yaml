@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221130
+test_cases:
+- expected_values:
+    RS6_COOLANT_FAN_1_ACTIVATION: 10.15
+  response: 7E80562113003F7
+- expected_values:
+    RS6_COOLANT_FAN_1_ACTIVATION: 15.62
+  response: 7E805621130061A
+- expected_values:
+    RS6_COOLANT_FAN_1_ACTIVATION: 57.03
+  response: '7E8056211301647'
