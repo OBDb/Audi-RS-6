@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221515
+test_cases:
+- expected_values:
+    RS6_CAT_T_CALC: 255
+  response: 7E8046215153D
+- expected_values:
+    RS6_CAT_T_CALC: 865
+  response: 7E804621515B7

@@ -1,0 +1,23 @@
+command_id: 714.77E.22220C|fc=1
+test_cases:
+- expected_values:
+    RS6_OUTSIDE_T: 3
+  response: 77E0462220C6A
+- expected_values:
+    RS6_OUTSIDE_T: 3.5
+  response: 77E0462220C6B
+- expected_values:
+    RS6_OUTSIDE_T: 6.5
+  response: 77E0462220C71
+- expected_values:
+    RS6_OUTSIDE_T: 7
+  response: 77E0462220C72
+- expected_values:
+    RS6_OUTSIDE_T: 7.5
+  response: 77E0462220C73
+- expected_values:
+    RS6_OUTSIDE_T: 8.5
+  response: 77E0462220C75
+- expected_values:
+    RS6_OUTSIDE_T: 23.5
+  response: 77E0462220C93

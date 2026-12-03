@@ -1,0 +1,29 @@
+command_id: 7E1.7E9.222105
+test_cases:
+- expected_values:
+    RS6_TQ_TRANSMITTING: 2.6
+  response: 7E905622105001A
+- expected_values:
+    RS6_TQ_TRANSMITTING: 3.2
+  response: '7E9056221050020'
+- expected_values:
+    RS6_TQ_TRANSMITTING: 4.1
+  response: '7E9056221050029'
+- expected_values:
+    RS6_TQ_TRANSMITTING: 5.3
+  response: '7E9056221050035'
+- expected_values:
+    RS6_TQ_TRANSMITTING: 6.7
+  response: '7E9056221050043'
+- expected_values:
+    RS6_TQ_TRANSMITTING: 10
+  response: '7E9056221050064'
+- expected_values:
+    RS6_TQ_TRANSMITTING: 12.3
+  response: 7E905622105007B
+- expected_values:
+    RS6_TQ_TRANSMITTING: 15
+  response: '7E9056221050096'
+- expected_values:
+    RS6_TQ_TRANSMITTING: 19.6
+  response: 7E90562210500C4

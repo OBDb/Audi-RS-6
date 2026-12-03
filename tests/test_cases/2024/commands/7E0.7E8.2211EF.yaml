@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211EF
+test_cases:
+- expected_values:
+    RS6_P_BEFORE_THROTTLE: 824.3747
+  response: 7E8056211EF5270
+- expected_values:
+    RS6_P_BEFORE_THROTTLE: 889.99967
+  response: 7E8056211EF5900
+- expected_values:
+    RS6_P_BEFORE_THROTTLE: 1129.84334
+  response: 7E8056211EF70FC
+- expected_values:
+    RS6_P_BEFORE_THROTTLE: 1429.4526
+  response: 7E8056211EF8EF2

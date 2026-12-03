@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211E0
+test_cases:
+- expected_values:
+    RS6_CMD_CRANK_TQ: 3.8
+  response: 7E8056211E00026
+- expected_values:
+    RS6_CMD_CRANK_TQ: -25.6
+  response: 7E8056211E0FF00
+- expected_values:
+    RS6_CMD_CRANK_TQ: -0.2
+  response: 7E8056211E0FFFE

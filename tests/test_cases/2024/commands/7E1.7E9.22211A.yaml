@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22211A
+test_cases:
+- expected_values:
+    RS6_MAX_PERMISSIBLE_ENG: 564
+  response: 7E90562211A0234
+- expected_values:
+    RS6_MAX_PERMISSIBLE_ENG: 935
+  response: 7E90562211A03A7

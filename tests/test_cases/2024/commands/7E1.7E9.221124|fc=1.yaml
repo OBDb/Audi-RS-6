@@ -1,0 +1,47 @@
+command_id: 7E1.7E9.221124|fc=1
+test_cases:
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 8.899
+  response: |-
+    7E9100D62112422C330
+    7E921C741531CF95A88
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 8.944
+  response: |-
+    7E9100D62112422F030
+    7E921DE41BA1D195AD0
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 8.977
+  response: |-
+    7E9100D621124231130
+    7E921EC41F91D275B00
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 9
+  response: |-
+    7E9100D621124232830
+    7E921F742251D335B20
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 9.004
+  response: |-
+    7E9100D621124232C30
+    7E921F9422D1D375B25
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 9.038
+  response: |-
+    7E9100D621124234E31
+    7E92112426E1D485B5D
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 9.042
+  response: |-
+    7E9100D621124235231
+    7E9211542771D4A5B66
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 9.046
+  response: |-
+    7E9100D621124235631
+    7E92117427C1D4B5B6B
+- expected_values:
+    RS6_CLU_1_HI_ADPT_POINT: 9.06
+  response: |-
+    7E9100D621124236431
+    7E9211D42931D4E5B7B

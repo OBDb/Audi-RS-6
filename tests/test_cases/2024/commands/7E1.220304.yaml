@@ -1,0 +1,5 @@
+command_id: 7E1.220304
+test_cases:
+- expected_values:
+    RS6_DRIVE_TIME_SPORT: 60
+  response: '7E90462030496'

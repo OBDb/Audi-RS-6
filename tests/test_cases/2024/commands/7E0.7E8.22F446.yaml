@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F446
+test_cases:
+- expected_values:
+    RS6_AAT_7E0_7E0: 2
+  response: 7E80462F4462A
+- expected_values:
+    RS6_AAT_7E0_7E0: 215
+  response: 7E80462F446FF

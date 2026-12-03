@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221211
+test_cases:
+- expected_values:
+    RS6_KNOCK_SNS_C2_V_MS: 0.01584
+  response: '7E80762121100005118'
+- expected_values:
+    RS6_KNOCK_SNS_C2_V_MS: 0.03047
+  response: 7E80762121100009C00
+- expected_values:
+    RS6_KNOCK_SNS_C2_V_MS: 0.04833
+  response: 7E8076212110000F773
+- expected_values:
+    RS6_KNOCK_SNS_C2_V_MS: 0.05011
+  response: 7E8076212110001008D
+- expected_values:
+    RS6_KNOCK_SNS_C2_V_MS: 0.06133
+  response: 7E807621211000139FE
+- expected_values:
+    RS6_KNOCK_SNS_C2_V_MS: 0.10641
+  response: 7E807621211000220D0

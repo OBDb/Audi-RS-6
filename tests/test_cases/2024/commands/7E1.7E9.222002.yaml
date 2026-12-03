@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.222002
+test_cases:
+- expected_values:
+    RS6_ENG_TQ_7E1: 4
+  response: '7E9056220020004'
+- expected_values:
+    RS6_ENG_TQ_7E1: 65488
+  response: 7E905622002FFD0
+- expected_values:
+    RS6_ENG_TQ_7E1: 65534
+  response: 7E905622002FFFE

@@ -1,0 +1,11 @@
+command_id: 7E1.222B1E
+test_cases:
+- expected_values:
+    RS6_TIRE_RR_SPD: 0
+  response: 7E905622B1E0000
+- expected_values:
+    RS6_TIRE_RR_SPD: 127.8
+  response: 7E905622B1E04FE
+- expected_values:
+    RS6_TIRE_RR_SPD: 130.8
+  response: 7E905622B1E051C

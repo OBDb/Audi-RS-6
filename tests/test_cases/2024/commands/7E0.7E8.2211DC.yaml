@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    RS6_MAP_RAW: 235.54688
+  response: 7E8056211DC0BC7
+- expected_values:
+    RS6_MAP_RAW: 259.84375
+  response: 7E8056211DC0CFE
+- expected_values:
+    RS6_MAP_RAW: 840.39062
+  response: 7E8056211DC2A05
+- expected_values:
+    RS6_MAP_RAW: 883.4375
+  response: 7E8056211DC2C2C

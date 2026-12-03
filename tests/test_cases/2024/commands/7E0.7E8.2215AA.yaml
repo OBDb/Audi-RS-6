@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2215AA
+test_cases:
+- expected_values:
+    RS6_PQ35_SELECTED_GEAR: 2
+  response: 7E8056215AA023F
+- expected_values:
+    RS6_PQ35_SELECTED_GEAR: 2
+  response: 7E8056215AA02FC
+- expected_values:
+    RS6_PQ35_SELECTED_GEAR: 3
+  response: 7E8056215AA0301
+- expected_values:
+    RS6_PQ35_SELECTED_GEAR: 9
+  response: 7E8056215AA093F

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221633
+test_cases:
+- expected_values:
+    RS6_LONGITUDINAL_ACCEL: 0.016
+  response: '7E8056216330010'
+- expected_values:
+    RS6_LONGITUDINAL_ACCEL: 0.256
+  response: '7E8056216330100'
+- expected_values:
+    RS6_LONGITUDINAL_ACCEL: -2.31
+  response: 7E805621633F6FA
+- expected_values:
+    RS6_LONGITUDINAL_ACCEL: -0.219
+  response: 7E805621633FF25

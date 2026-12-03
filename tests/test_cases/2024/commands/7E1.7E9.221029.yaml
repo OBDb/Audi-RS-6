@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221029
+test_cases:
+- expected_values:
+    RS6_CURRENT_N371_P_CTRL_6: 50
+  response: 7E90562102901F4
+- expected_values:
+    RS6_CURRENT_N371_P_CTRL_6: 359.9
+  response: 7E9056210290E0F
+- expected_values:
+    RS6_CURRENT_N371_P_CTRL_6: 458.4
+  response: 7E90562102911E8

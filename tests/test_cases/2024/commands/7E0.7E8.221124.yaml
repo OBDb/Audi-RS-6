@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221124
+test_cases:
+- expected_values:
+    RS6_CAMSHAFT_VSS: 259.25
+  response: 7E805621124040D
+- expected_values:
+    RS6_CAMSHAFT_VSS: 1089.75
+  response: '7E8056211241107'
+- expected_values:
+    RS6_CAMSHAFT_VSS: 1151.25
+  response: 7E80562112411FD
+- expected_values:
+    RS6_CAMSHAFT_VSS: 2225
+  response: 7E80562112422C4

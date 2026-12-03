@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2258D1
+test_cases:
+- expected_values:
+    RS6_ENG_OIL_LEVEL: 2.42
+  response: |-
+    7E810116258D1000102
+    7E821C4000102B900F2
+    7E82200030007000000

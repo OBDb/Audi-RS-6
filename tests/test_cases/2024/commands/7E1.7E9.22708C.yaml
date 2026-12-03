@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.22708C
+test_cases:
+- expected_values:
+    RS6_FILL_P_CLU_C: -160
+  response: 7E90462708CF0
+- expected_values:
+    RS6_FILL_P_CLU_C: -150
+  response: 7E90462708CF1
+- expected_values:
+    RS6_FILL_P_CLU_C: -70
+  response: 7E90462708CF9

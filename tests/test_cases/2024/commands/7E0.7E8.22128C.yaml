@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22128C
+test_cases:
+- expected_values:
+    RS6_AVG_INJ_TIME: 0.5036
+  response: 7E80762128C000004EB
+- expected_values:
+    RS6_AVG_INJ_TIME: 0.5112
+  response: 7E80762128C000004FE
+- expected_values:
+    RS6_AVG_INJ_TIME: 2.0488
+  response: 7E80762128C00001402
+- expected_values:
+    RS6_AVG_INJ_TIME: 2.4768
+  response: 7E80762128C00001830

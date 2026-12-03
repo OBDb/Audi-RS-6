@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211C1
+test_cases:
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 32
+  response: 7E8056211C120D1
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 33
+  response: 7E8056211C12130
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 33
+  response: 7E8056211C1215F
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 34
+  response: 7E8056211C12202
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 34
+  response: 7E8056211C12239
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 35
+  response: 7E8056211C1230C
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 35
+  response: 7E8056211C1231E
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 35
+  response: 7E8056211C12389
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 35
+  response: 7E8056211C123CD
+- expected_values:
+    RS6_PARTICLE_FLT_FIELD_REGEN: 36
+  response: 7E8056211C1242B

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    RS6_MAF_CMD: 17.1
+  response: 7E8056211AD00AB
+- expected_values:
+    RS6_MAF_CMD: 50.9
+  response: 7E8056211AD01FD
+- expected_values:
+    RS6_MAF_CMD: 51.2
+  response: 7E8056211AD0200
+- expected_values:
+    RS6_MAF_CMD: 336.1
+  response: 7E8056211AD0D21

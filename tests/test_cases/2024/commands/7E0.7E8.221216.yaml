@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221216
+test_cases:
+- expected_values:
+    RS6_REL_LOAD: 14.22827
+  response: 7E805621216025F
+- expected_values:
+    RS6_REL_LOAD: 24.00288
+  response: '7E8056212160400'
+- expected_values:
+    RS6_REL_LOAD: 47.98231
+  response: 7E80562121607FF
+- expected_values:
+    RS6_REL_LOAD: 79.0876
+  response: 7E8056212160D2E

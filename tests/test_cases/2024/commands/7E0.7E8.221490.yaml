@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221490
+test_cases:
+- expected_values:
+    RS6_BRAKE_BOOSTER_LOW_P_ACT: 624.03142
+  response: 7E8056214903E67
+- expected_values:
+    RS6_BRAKE_BOOSTER_LOW_P_ACT: 700.04802
+  response: '7E8056214904601'
+- expected_values:
+    RS6_BRAKE_BOOSTER_LOW_P_ACT: 748.99396
+  response: 7E8056214904AE6
+- expected_values:
+    RS6_BRAKE_BOOSTER_LOW_P_ACT: 760.16598
+  response: 7E8056214904C04

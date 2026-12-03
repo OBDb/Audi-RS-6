@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.222106
+test_cases:
+- expected_values:
+    RS6_VSS_HR: 0
+  response: '7E9056221060000'
+- expected_values:
+    RS6_VSS_HR: 104.88
+  response: 7E90562210628F8
+- expected_values:
+    RS6_VSS_HR: 132.36
+  response: 7E90562210633B4

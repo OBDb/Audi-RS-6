@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211BD
+test_cases:
+- expected_values:
+    RS6_EOT_ECM: 37.7
+  response: 7E8056211BD0C24
+- expected_values:
+    RS6_EOT_ECM: 85.1
+  response: 7E8056211BD0DFE
+- expected_values:
+    RS6_EOT_ECM: 85.3
+  response: 7E8056211BD0E00

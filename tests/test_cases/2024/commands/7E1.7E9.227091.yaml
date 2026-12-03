@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.227091
+test_cases:
+- expected_values:
+    RS6_ADPT_CNT_CLU_D: 20
+  response: '7E90462709114'
+- expected_values:
+    RS6_ADPT_CNT_CLU_D: 21
+  response: '7E90462709115'

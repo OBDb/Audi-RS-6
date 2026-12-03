@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221141
+test_cases:
+- expected_values:
+    RS6_SEG_AD_MMV_ER_L_3: 6.65787
+  response: 7E8056211416D15
+- expected_values:
+    RS6_SEG_AD_MMV_ER_L_3: -7.8125
+  response: '7E8056211418000'
+- expected_values:
+    RS6_SEG_AD_MMV_ER_L_3: -7.38601
+  response: 7E80562114186FD
+- expected_values:
+    RS6_SEG_AD_MMV_ER_L_3: -7.3686
+  response: '7E8056211418746'

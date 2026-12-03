@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.22102A
+test_cases:
+- expected_values:
+    RS6_7E1_102A_B0_RAW: 0
+  response: 7E90562102A0000
+- expected_values:
+    RS6_7E1_102A_B0_RAW: 6644
+  response: 7E90562102A19F4
+- expected_values:
+    RS6_7E1_102A_B0_RAW: 7309
+  response: 7E90562102A1C8D

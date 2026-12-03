@@ -1,0 +1,23 @@
+command_id: 714.77E.2222B8|fc=1
+test_cases:
+- expected_values:
+    RS6_714_22B8_B0_RAW: 67034336
+  response: 77E076222B803FEDCE0
+- expected_values:
+    RS6_714_22B8_B0_RAW: 67036326
+  response: 77E076222B803FEE4A6
+- expected_values:
+    RS6_714_22B8_B0_RAW: 67086483
+  response: 77E076222B803FFA893
+- expected_values:
+    RS6_714_22B8_B0_RAW: 67093334
+  response: 77E076222B803FFC356
+- expected_values:
+    RS6_714_22B8_B0_RAW: 67100244
+  response: 77E076222B803FFDE54
+- expected_values:
+    RS6_714_22B8_B0_RAW: 67102006
+  response: 77E076222B803FFE536
+- expected_values:
+    RS6_714_22B8_B0_RAW: 67104537
+  response: 77E076222B803FFEF19

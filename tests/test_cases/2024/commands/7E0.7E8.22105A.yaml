@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22105A
+test_cases:
+- expected_values:
+    RS6_BATTERY_V: 12240
+  response: 7E80562105A0264
+- expected_values:
+    RS6_BATTERY_V: 14560
+  response: 7E80562105A02D8

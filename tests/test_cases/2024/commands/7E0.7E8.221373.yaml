@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221373
+test_cases:
+- expected_values:
+    RS6_CAM_ADJ_INT_BANK_1_SPEC: 0.248
+  response: 7E805621373001F
+- expected_values:
+    RS6_CAM_ADJ_INT_BANK_1_SPEC: 10.24
+  response: '7E8056213730500'
+- expected_values:
+    RS6_CAM_ADJ_INT_BANK_1_SPEC: -2
+  response: 7E805621373FF06
+- expected_values:
+    RS6_CAM_ADJ_INT_BANK_1_SPEC: -0.04
+  response: 7E805621373FFFB

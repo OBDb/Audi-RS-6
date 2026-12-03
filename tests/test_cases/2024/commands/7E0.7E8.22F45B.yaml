@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F45B
+test_cases:
+- expected_values:
+    RS6_HVBAT_REMAINING: 0
+  response: 7E80462F45B00
+- expected_values:
+    RS6_HVBAT_REMAINING: 60.39216
+  response: 7E80462F45B9A

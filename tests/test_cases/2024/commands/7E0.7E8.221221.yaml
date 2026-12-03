@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221221
+test_cases:
+- expected_values:
+    RS6_PQ35_ACCEL_PED_1: 0
+  response: '7E8056212210000'
+- expected_values:
+    RS6_PQ35_ACCEL_PED_1: -21
+  response: 7E805621221FF97
+- expected_values:
+    RS6_PQ35_ACCEL_PED_1: -2.2
+  response: 7E805621221FFF5

@@ -1,0 +1,23 @@
+command_id: 7E1.7E9.221033
+test_cases:
+- expected_values:
+    RS6_TIME_SINCE_SHIFT: 840
+  response: 7E9046210331C
+- expected_values:
+    RS6_TIME_SINCE_SHIFT: 1380
+  response: 7E9046210332E
+- expected_values:
+    RS6_TIME_SINCE_SHIFT: 1800
+  response: 7E9046210333C
+- expected_values:
+    RS6_TIME_SINCE_SHIFT: 2130
+  response: '7E90462103347'
+- expected_values:
+    RS6_TIME_SINCE_SHIFT: 2310
+  response: 7E9046210334D
+- expected_values:
+    RS6_TIME_SINCE_SHIFT: 7530
+  response: 7E904621033FB
+- expected_values:
+    RS6_TIME_SINCE_SHIFT: 7650
+  response: 7E904621033FF

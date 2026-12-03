@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2215C1
+test_cases:
+- expected_values:
+    RS6_IAT_BEFORE_THROTTLE: -40.5
+  response: 7E8056215C10AD1
+- expected_values:
+    RS6_IAT_BEFORE_THROTTLE: -40.5
+  response: 7E8056215C10AFD
+- expected_values:
+    RS6_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10B00
+- expected_values:
+    RS6_IAT_BEFORE_THROTTLE: -39
+  response: 7E8056215C10C00

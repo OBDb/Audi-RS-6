@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22136D
+test_cases:
+- expected_values:
+    RS6_CAM_ADJ_EXH_BANK_2_ACT: 1.01562
+  response: 7E80562136D0041
+- expected_values:
+    RS6_CAM_ADJ_EXH_BANK_2_ACT: -8.04688
+  response: 7E80562136DFDFD
+- expected_values:
+    RS6_CAM_ADJ_EXH_BANK_2_ACT: -7.95312
+  response: 7E80562136DFE03
+- expected_values:
+    RS6_CAM_ADJ_EXH_BANK_2_ACT: -3.875
+  response: 7E80562136DFF08

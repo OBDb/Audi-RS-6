@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    RS6_MEAN_INJ_QUANTITY: 152.66
+  response: 7E8056211393BA2
+- expected_values:
+    RS6_MEAN_INJ_QUANTITY: 163.84
+  response: '7E8056211394000'
+- expected_values:
+    RS6_MEAN_INJ_QUANTITY: 168.95
+  response: 7E80562113941FF
+- expected_values:
+    RS6_MEAN_INJ_QUANTITY: 184.96
+  response: '7E8056211394840'

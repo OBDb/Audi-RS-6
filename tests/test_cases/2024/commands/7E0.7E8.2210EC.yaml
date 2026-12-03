@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210EC
+test_cases:
+- expected_values:
+    RS6_VLV_TIM_DIFF_ACT_SET: 0
+  response: 7E8056210EC0000
+- expected_values:
+    RS6_VLV_TIM_DIFF_ACT_SET: -2.51562
+  response: 7E8056210ECFF5F
+- expected_values:
+    RS6_VLV_TIM_DIFF_ACT_SET: -0.01562
+  response: 7E8056210ECFFFF

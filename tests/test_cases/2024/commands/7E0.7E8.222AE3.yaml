@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222AE3
+test_cases:
+- expected_values:
+    RS6_EGT_AFTER_CAT_MODEL_B: 171.14073
+  response: 7E805622AE34A0C
+- expected_values:
+    RS6_EGT_AFTER_CAT_MODEL_B: 716.96487
+  response: 7E805622AE3A504
+- expected_values:
+    RS6_EGT_AFTER_CAT_MODEL_B: 830.75636
+  response: 7E805622AE3B7FB
+- expected_values:
+    RS6_EGT_AFTER_CAT_MODEL_B: 863.26487
+  response: 7E805622AE3BD66

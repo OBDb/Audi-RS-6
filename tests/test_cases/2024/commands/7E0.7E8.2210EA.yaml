@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    RS6_OPEN_CAM_SHFT_ANG: -9.4
+  response: 7E8056210EAFFA2
+- expected_values:
+    RS6_OPEN_CAM_SHFT_ANG: -8.6
+  response: 7E8056210EAFFAA
+- expected_values:
+    RS6_OPEN_CAM_SHFT_ANG: -8.2
+  response: 7E8056210EAFFAE
+- expected_values:
+    RS6_OPEN_CAM_SHFT_ANG: -7.8
+  response: 7E8056210EAFFB2
+- expected_values:
+    RS6_OPEN_CAM_SHFT_ANG: -6.5
+  response: 7E8056210EAFFBF
+- expected_values:
+    RS6_OPEN_CAM_SHFT_ANG: -5.5
+  response: 7E8056210EAFFC9
+- expected_values:
+    RS6_OPEN_CAM_SHFT_ANG: -4
+  response: 7E8056210EAFFD8

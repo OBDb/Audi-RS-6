@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215D1
+test_cases:
+- expected_values:
+    RS6_VEHICLE_LATERAL_ACCELERATION_RAW_VALUE: 0
+  response: 7E8056215D10000
+- expected_values:
+    RS6_VEHICLE_LATERAL_ACCELERATION_RAW_VALUE: -0.56
+  response: 7E8056215D1FFC8
+- expected_values:
+    RS6_VEHICLE_LATERAL_ACCELERATION_RAW_VALUE: -0.01
+  response: 7E8056215D1FFFF

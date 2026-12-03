@@ -1,0 +1,23 @@
+command_id: 7E1.220302
+test_cases:
+- expected_values:
+    RS6_DRIVE_TIME: 961.25
+  response: 7E9056203020F05
+- expected_values:
+    RS6_DRIVE_TIME: 962
+  response: 7E9056203020F08
+- expected_values:
+    RS6_DRIVE_TIME: 962.75
+  response: 7E9056203020F0B
+- expected_values:
+    RS6_DRIVE_TIME: 963.25
+  response: 7E9056203020F0D
+- expected_values:
+    RS6_DRIVE_TIME: 963.5
+  response: 7E9056203020F0E
+- expected_values:
+    RS6_DRIVE_TIME: 964
+  response: 7E9056203020F10
+- expected_values:
+    RS6_DRIVE_TIME: 964.25
+  response: 7E9056203020F11

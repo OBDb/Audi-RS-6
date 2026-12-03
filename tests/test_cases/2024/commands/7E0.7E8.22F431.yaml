@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    RS6_CLR_DIST: 53
+  response: 7E80562F4310035
+- expected_values:
+    RS6_CLR_DIST: 227
+  response: 7E80562F43100E3
+- expected_values:
+    RS6_CLR_DIST: 260
+  response: 7E80562F4310104

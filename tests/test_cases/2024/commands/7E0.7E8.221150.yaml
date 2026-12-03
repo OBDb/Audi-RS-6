@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221150
+test_cases:
+- expected_values:
+    RS6_MISFIRES_C3_ECM: 1101
+  response: 7E805621150044D
+- expected_values:
+    RS6_MISFIRES_C3_ECM: 1105
+  response: '7E8056211500451'
+- expected_values:
+    RS6_MISFIRES_C3_ECM: 1106
+  response: '7E8056211500452'
+- expected_values:
+    RS6_MISFIRES_C3_ECM: 1107
+  response: '7E8056211500453'

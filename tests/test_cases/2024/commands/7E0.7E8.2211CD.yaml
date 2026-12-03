@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    RS6_TCO_1_SYS: -40
+  response: 7E8056211CD000B
+- expected_values:
+    RS6_TCO_1_SYS: 213
+  response: 7E8056211CDFDFE
+- expected_values:
+    RS6_TCO_1_SYS: 214
+  response: 7E8056211CDFE01
+- expected_values:
+    RS6_TCO_1_SYS: 215
+  response: 7E8056211CDFF07

@@ -1,0 +1,10 @@
+command_id: 7E5.7ED.22189D
+test_cases:
+- expected_values:
+    RS6_HVBAT_INLET_T: 21
+    RS6_HVBAT_OUTLET_T: 22
+  response: 7ED0562189D7A79
+- expected_values:
+    RS6_HVBAT_INLET_T: 31
+    RS6_HVBAT_OUTLET_T: 30
+  response: 7ED0562189D8283

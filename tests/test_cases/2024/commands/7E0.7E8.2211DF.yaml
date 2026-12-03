@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211DF
+test_cases:
+- expected_values:
+    RS6_POWERTRAIN_OVERALL: 2.12
+  response: 7E8056211DF00D4
+- expected_values:
+    RS6_POWERTRAIN_OVERALL: 2.68
+  response: 7E8056211DF010C
+- expected_values:
+    RS6_POWERTRAIN_OVERALL: 10.04
+  response: 7E8056211DF03EC
+- expected_values:
+    RS6_POWERTRAIN_OVERALL: 29.4
+  response: 7E8056211DF0B7C

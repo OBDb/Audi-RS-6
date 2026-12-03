@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    RS6_CRANK_ROT_ANG: 11.8
+  response: 7E8056210EB0076
+- expected_values:
+    RS6_CRANK_ROT_ANG: 25.6
+  response: 7E8056210EB0100
+- expected_values:
+    RS6_CRANK_ROT_ANG: 51
+  response: 7E8056210EB01FE
+- expected_values:
+    RS6_CRANK_ROT_ANG: 51.2
+  response: 7E8056210EB0200

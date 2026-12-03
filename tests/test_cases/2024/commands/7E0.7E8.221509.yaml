@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221509
+test_cases:
+- expected_values:
+    RS6_AMBIENT_AIR_P: 809.289
+  response: 7E805621509510F
+- expected_values:
+    RS6_AMBIENT_AIR_P: 818.61
+  response: 7E80562150951FE
+- expected_values:
+    RS6_AMBIENT_AIR_P: 828.711
+  response: '7E8056215095301'
+- expected_values:
+    RS6_AMBIENT_AIR_P: 838.773
+  response: '7E8056215095403'

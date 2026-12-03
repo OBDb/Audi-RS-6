@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.221021
+test_cases:
+- expected_values:
+    RS6_TCM_DRAG_TQ: 1
+  response: '7E9056210210001'
+- expected_values:
+    RS6_TCM_DRAG_TQ: 2
+  response: '7E9056210210002'
+- expected_values:
+    RS6_TCM_DRAG_TQ: 8
+  response: '7E9056210210008'
+- expected_values:
+    RS6_TCM_DRAG_TQ: 47
+  response: 7E905621021002F
+- expected_values:
+    RS6_TCM_DRAG_TQ: 68
+  response: '7E9056210210044'

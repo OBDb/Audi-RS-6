@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2214B4
+test_cases:
+- expected_values:
+    RS6_FUEL_LEVEL_INPUT_V1: 3
+  response: 7E8056214B4012C
+- expected_values:
+    RS6_FUEL_LEVEL_INPUT_V1: 18
+  response: 7E8056214B40708
+- expected_values:
+    RS6_FUEL_LEVEL_INPUT_V1: 23
+  response: 7E8056214B408FC
+- expected_values:
+    RS6_FUEL_LEVEL_INPUT_V1: 73
+  response: 7E8056214B41C84

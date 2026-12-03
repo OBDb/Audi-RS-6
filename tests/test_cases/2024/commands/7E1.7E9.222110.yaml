@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.222110
+test_cases:
+- expected_values:
+    RS6_ENG_SPEC_TQ_DURING: 2
+  response: '7E9056221100002'
+- expected_values:
+    RS6_ENG_SPEC_TQ_DURING: 238
+  response: 7E90562211000EE
+- expected_values:
+    RS6_ENG_SPEC_TQ_DURING: 65463
+  response: 7E905622110FFB7

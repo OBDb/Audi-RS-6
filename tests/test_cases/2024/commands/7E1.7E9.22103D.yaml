@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.22103D
+test_cases:
+- expected_values:
+    RS6_ODO_7E1_2: 66863
+  response: 7E90662103D01052F
+- expected_values:
+    RS6_ODO_7E1_2: 67070
+  response: 7E90662103D0105FE
+- expected_values:
+    RS6_ODO_7E1_2: 67074
+  response: 7E90662103D010602

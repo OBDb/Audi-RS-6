@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211DA
+test_cases:
+- expected_values:
+    RS6_INT_MANIFOLD_P: 236.09375
+  response: 7E8056211DA0BCE
+- expected_values:
+    RS6_INT_MANIFOLD_P: 599.76562
+  response: 7E8056211DA1DFD
+- expected_values:
+    RS6_INT_MANIFOLD_P: 840.54688
+  response: 7E8056211DA2A07
+- expected_values:
+    RS6_INT_MANIFOLD_P: 1132.89062
+  response: 7E8056211DA38A5

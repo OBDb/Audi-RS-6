@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211D4
+test_cases:
+- expected_values:
+    RS6_TURBOCHARGER_INLET_P: 233.82812
+  response: 7E8056211D40BB1
+- expected_values:
+    RS6_TURBOCHARGER_INLET_P: 279.92188
+  response: 7E8056211D40DFF
+- expected_values:
+    RS6_TURBOCHARGER_INLET_P: 660
+  response: 7E8056211D42100
+- expected_values:
+    RS6_TURBOCHARGER_INLET_P: 949.76562
+  response: 7E8056211D42F7D

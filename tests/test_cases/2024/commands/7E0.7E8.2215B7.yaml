@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215B7
+test_cases:
+- expected_values:
+    RS6_ENG_OIL_SUMP_T: 90.26
+  response: 7E8056215B70BF1
+- expected_values:
+    RS6_ENG_OIL_SUMP_T: 184.76
+  response: 7E8056215B70DFE
+- expected_values:
+    RS6_ENG_OIL_SUMP_T: 185.48
+  response: 7E8056215B70E02

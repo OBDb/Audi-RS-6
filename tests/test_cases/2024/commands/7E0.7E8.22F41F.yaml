@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    RS6_RUNTM: 0
+  response: 7E80562F41F0000
+- expected_values:
+    RS6_RUNTM: 1019
+  response: 7E80562F41F03FB
+- expected_values:
+    RS6_RUNTM: 1024
+  response: 7E80562F41F0400

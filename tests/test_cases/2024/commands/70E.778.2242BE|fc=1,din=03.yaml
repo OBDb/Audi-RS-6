@@ -1,0 +1,17 @@
+command_id: 70E.778.2242BE|fc=1,din=03
+test_cases:
+- expected_values:
+    RS6_LEFT_REAR_HI_AIR_T: 10.75
+  response: 778076242BE03CC0703
+- expected_values:
+    RS6_LEFT_REAR_HI_AIR_T: 13.6875
+  response: 778076242BE03FB0628
+- expected_values:
+    RS6_LEFT_REAR_HI_AIR_T: 19.625
+  response: 778076242BE045A04E6
+- expected_values:
+    RS6_LEFT_REAR_HI_AIR_T: 25
+  response: 778076242BE04B003E6
+- expected_values:
+    RS6_LEFT_REAR_HI_AIR_T: 30.4375
+  response: 778076242BE05070324

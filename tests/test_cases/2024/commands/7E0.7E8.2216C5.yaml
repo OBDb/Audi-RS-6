@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2216C5
+test_cases:
+- expected_values:
+    RS6_THROTTLE_REGULATOR: 4.54688
+  response: 7E8056216C50246
+- expected_values:
+    RS6_THROTTLE_REGULATOR: 6.03125
+  response: 7E8056216C50304
+- expected_values:
+    RS6_THROTTLE_REGULATOR: 15.92969
+  response: 7E8056216C507F7
+- expected_values:
+    RS6_THROTTLE_REGULATOR: 62.04688
+  response: 7E8056216C51F06

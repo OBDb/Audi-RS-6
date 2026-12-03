@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    RS6_NUM_INJECTIONS: 0
+  response: 7E80562430E0000
+- expected_values:
+    RS6_NUM_INJECTIONS: 29689
+  response: 7E80562430E73F9
+- expected_values:
+    RS6_NUM_INJECTIONS: 64304
+  response: 7E80562430EFB30

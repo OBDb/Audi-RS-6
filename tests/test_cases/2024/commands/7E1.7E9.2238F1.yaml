@@ -1,0 +1,7 @@
+command_id: 7E1.7E9.2238F1
+test_cases:
+- expected_values:
+    RS6_LAUNCH_CTRL_CNT_VAR_2: 8
+  response: |-
+    7E910096238F1000800
+    7E92106000000000000

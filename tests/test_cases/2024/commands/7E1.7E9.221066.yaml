@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221066
+test_cases:
+- expected_values:
+    RS6_ANALYSIS_CLU_1_T_1: 358.42
+  response: '7E9056210660146'
+- expected_values:
+    RS6_ANALYSIS_CLU_1_T_1: 1065
+  response: 7E90562106602D0
+- expected_values:
+    RS6_ANALYSIS_CLU_1_T_1: 0.06
+  response: '7E9056210660300'

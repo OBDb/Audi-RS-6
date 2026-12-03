@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221154
+test_cases:
+- expected_values:
+    RS6_EM_TORQ_2: 134.71875
+  response: 7E80562115410D7
+- expected_values:
+    RS6_EM_TORQ_2: 135.5625
+  response: 7E80562115410F2

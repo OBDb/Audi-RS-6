@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221010
+test_cases:
+- expected_values:
+    RS6_ENGINE_TORQUE: 0
+  response: '7E8056210100000'
+- expected_values:
+    RS6_ENGINE_TORQUE: 101.7
+  response: 7E80562101003F9
+- expected_values:
+    RS6_ENGINE_TORQUE: 283.3
+  response: 7E8056210100B11

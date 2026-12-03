@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221065
+test_cases:
+- expected_values:
+    RS6_CYL_HEAD_T: 136.16
+  response: 7E8056210650CF0
+- expected_values:
+    RS6_CYL_HEAD_T: 184.94
+  response: 7E8056210650DFF
+- expected_values:
+    RS6_CYL_HEAD_T: 185.12
+  response: 7E8056210650E00

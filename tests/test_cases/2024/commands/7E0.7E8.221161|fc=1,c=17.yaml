@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221161|fc=1,c=17
+test_cases:
+- expected_values:
+    RS6_ENGINE_RPM_AT_IDLE_REQUIRED: 750
+  response: 7E80562116105DC
+- expected_values:
+    RS6_ENGINE_RPM_AT_IDLE_REQUIRED: 950
+  response: 7E805621161076C

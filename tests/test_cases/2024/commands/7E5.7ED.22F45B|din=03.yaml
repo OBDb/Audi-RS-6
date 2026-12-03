@@ -1,0 +1,8 @@
+command_id: 7E5.7ED.22F45B|din=03
+test_cases:
+- expected_values:
+    RS6_BMS_SOC_HIRES: 45.88235
+  response: 7ED0462F45B75
+- expected_values:
+    RS6_BMS_SOC_HIRES: 61.17647
+  response: 7ED0462F45B9C
